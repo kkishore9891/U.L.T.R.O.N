@@ -2,7 +2,7 @@
 
 **Universal Lifestyle & Time Resource Optimisation Nexus**
 
-*Your Personal AI Life OS*
+*Your AI-Powered Life Assistant*
 
 ---
 
